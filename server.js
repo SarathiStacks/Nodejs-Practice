@@ -6,9 +6,8 @@ import fs from 'fs/promises';
 const server = http.createServer((req, res) => {
     try{
         if(req.method==='GET'){
-                if(req.url==='/'){
-        res.writeHead(200,{'Content-Type':'text/html'});
-        res.end('<h1>homepage</h1>');
+            if(req.url==='/'){
+        
     }
     else if(req.url==='/about'){
         res.writeHead(200,{'Content-Type':'text/html'});
